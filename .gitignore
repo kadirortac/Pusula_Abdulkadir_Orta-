@@ -1,3 +1,9 @@
-"venv/" 
-"*.csv" 
-"*.xlsx" 
+# Sanal ortam
+venv/
+
+# Python önbellek dosyaları
+__pycache__/
+*.pyc
+
+# Veri dosyaları
+*.xlsx
